@@ -12,8 +12,7 @@ const PEDIDO = {
   nome: "Teste de fumaça",
   pizzas: [{ tamanho: { id: 2, valor: 40 }, sabores: [{ id: 1 }], valor: 40 }],
   statusId: 5,
-  taxaEntrega: 8,
-  total: 48,
+  total: 40,
 };
 
 async function main() {
